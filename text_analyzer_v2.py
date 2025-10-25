@@ -9,6 +9,9 @@ import pyperclip
 import pyautogui
 from pynput import keyboard
 from pynput.keyboard import Key, Listener
+from PIL import Image
+import io
+import base64
 
 # Cargar variables de entorno
 load_dotenv()
@@ -66,6 +69,7 @@ class TextAnalyzer:
         logger.info("   Ctrl+F1: Analizar texto seleccionado")
         logger.info("   Ctrl+F2: Escribir respuesta en campo activo")
         logger.info("   Ctrl+F3: Cambiar API")
+        logger.info("   Ctrl+F5: Capturar pantalla y analizar")
         logger.info("   Ctrl+F4: Salir de la aplicación")
 
     def on_key_press(self, key):
@@ -84,6 +88,8 @@ class TextAnalyzer:
                 self.pressed_keys.add("f3")
             elif key == Key.f4:
                 self.pressed_keys.add("f4")
+            elif key == Key.f5:
+                self.pressed_keys.add("f5")
 
             # Verificar combinaciones de teclas
             self.check_hotkeys()
@@ -107,6 +113,8 @@ class TextAnalyzer:
                 self.pressed_keys.discard("f3")
             elif key == Key.f4:
                 self.pressed_keys.discard("f4")
+            elif key == Key.f5:
+                self.pressed_keys.discard("f5")
 
         except AttributeError:
             pass
@@ -127,6 +135,13 @@ class TextAnalyzer:
         elif "ctrl" in self.pressed_keys and "f3" in self.pressed_keys:
             self.pressed_keys.clear()
             threading.Thread(target=self.switch_api, daemon=True).start()
+
+        # Ctrl+F5: Capturar pantalla y analizar
+        elif "ctrl" in self.pressed_keys and "f5" in self.pressed_keys:
+            self.pressed_keys.clear()
+            threading.Thread(
+                target=self.capture_and_analyze_screen, daemon=True
+            ).start()
 
         # Ctrl+F4: Salir
         elif "ctrl" in self.pressed_keys and "f4" in self.pressed_keys:
@@ -231,6 +246,94 @@ class TextAnalyzer:
         result = response.json()
         return result["choices"][0]["message"]["content"]
 
+    def capture_and_analyze_screen(self):
+        """Capturar pantalla y analizar con IA"""
+        try:
+            logger.info("Capturando pantalla...")
+
+            # Tomar captura de pantalla
+            screenshot = pyautogui.screenshot()
+
+            # Analizar con IA
+            if self.api_choice == "gemini":
+                response = self.analyze_screenshot_with_gemini(screenshot)
+            else:
+                response = self.analyze_screenshot_with_openai(screenshot)
+
+            self.last_response = response
+            logger.info(f"Análisis de pantalla completado: {response[:100]}...")
+
+            # Mostrar notificación
+            self.show_notification(f"Pantalla analizada con {self.api_choice.upper()}")
+
+        except Exception as e:
+            logger.error(f"Error al analizar pantalla: {e}")
+            self.show_notification(f"Error: {str(e)}")
+
+    def analyze_screenshot_with_gemini(self, screenshot):
+        """Analizar captura de pantalla con Gemini"""
+        if not self.gemini_model:
+            raise Exception("API key de Gemini no configurada")
+
+        # Convertir imagen a bytes
+        img_buffer = io.BytesIO()
+        screenshot.save(img_buffer, format="PNG")
+        img_data = img_buffer.getvalue()
+
+        # Crear prompt optimizado
+        prompt = "Analiza esta captura de pantalla y responde de forma directa y concisa en español. No uses caracteres especiales ni documentes código. Sé concreto:"
+
+        # Generar respuesta
+        response = self.gemini_model.generate_content([prompt, img_data])
+        return response.text
+
+    def analyze_screenshot_with_openai(self, screenshot):
+        """Analizar captura de pantalla con OpenAI"""
+        if not self.openai_key:
+            raise Exception("API key de OpenAI no configurada")
+
+        # Convertir imagen a base64
+        img_buffer = io.BytesIO()
+        screenshot.save(img_buffer, format="PNG")
+        img_base64 = base64.b64encode(img_buffer.getvalue()).decode()
+
+        # Preparar datos para la API
+        headers = {
+            "Content-Type": "application/json",
+            "Authorization": f"Bearer {self.openai_key}",
+        }
+
+        data = {
+            "model": "gpt-4-vision-preview",
+            "messages": [
+                {
+                    "role": "user",
+                    "content": [
+                        {
+                            "type": "text",
+                            "text": "Analiza esta captura de pantalla y responde de forma directa y concisa en español. No uses caracteres especiales ni documentes código. Sé concreto:",
+                        },
+                        {
+                            "type": "image_url",
+                            "image_url": {"url": f"data:image/png;base64,{img_base64}"},
+                        },
+                    ],
+                }
+            ],
+            "max_tokens": 1000,
+        }
+
+        # Hacer petición
+        response = requests.post(
+            "https://api.openai.com/v1/chat/completions", headers=headers, json=data
+        )
+
+        if response.status_code != 200:
+            raise Exception(f"Error de API: {response.status_code} - {response.text}")
+
+        result = response.json()
+        return result["choices"][0]["message"]["content"]
+
     def type_last_response(self):
         """Escribir la última respuesta directamente en el campo activo"""
         if not self.last_response:
@@ -298,9 +401,13 @@ class TextAnalyzer:
         print("  Ctrl+F1: Analizar texto seleccionado")
         print("  Ctrl+F2: Escribir respuesta en campo activo")
         print("  Ctrl+F3: Cambiar API")
+        print("  Ctrl+F5: Capturar pantalla y analizar")
         print("  Ctrl+F4: Salir")
         print("\nSelecciona texto en cualquier aplicacion y presiona Ctrl+F1")
         print("Luego haz clic en un campo de texto y presiona Ctrl+F2")
+        print("\nO captura pantalla:")
+        print("1. Presiona Ctrl+F5 para capturar y analizar pantalla")
+        print("2. Presiona Ctrl+F2 para escribir la respuesta")
         print("=" * 50)
 
         try:
