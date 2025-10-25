@@ -1,0 +1,206 @@
+2025-10-25 10:09:53,364 - INFO -    Ctrl+Shift+A: Analizar texto seleccionado
+2025-10-25 10:09:53,373 - INFO -    Ctrl+Shift+C: Copiar �ltima respuesta
+2025-10-25 10:09:53,388 - INFO -    Ctrl+Shift+S: Cambiar API
+2025-10-25 10:09:53,421 - INFO -    Ctrl+Shift+Q: Salir de la aplicaci�n
+2025-10-25 10:13:38,359 - INFO -    F1: Analizar texto seleccionado
+2025-10-25 10:13:38,360 - INFO -    F2: Copiar �ltima respuesta
+2025-10-25 10:13:38,360 - INFO -    F3: Cambiar API
+2025-10-25 10:13:38,361 - INFO -    F4: Salir de la aplicaci�n
+2025-10-25 10:13:46,296 - ERROR - Error al analizar texto: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-25 10:13:50,196 - ERROR - Error al analizar texto: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-25 10:14:11,661 - ERROR - Error al analizar texto: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-25 10:16:19,619 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 10:16:19,620 - INFO -    Ctrl+F2: Copiar �ltima respuesta
+2025-10-25 10:16:19,620 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 10:16:19,621 - INFO -    Ctrl+F4: Salir de la aplicaci�n
+2025-10-25 10:16:32,651 - ERROR - Error al analizar texto: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-25 10:16:59,602 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 10:16:59,602 - INFO -    Ctrl+F2: Copiar �ltima respuesta
+2025-10-25 10:16:59,603 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 10:16:59,603 - INFO -    Ctrl+F4: Salir de la aplicaci�n
+2025-10-25 10:17:05,014 - ERROR - Error al analizar texto: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-25 10:18:40,091 - INFO - Gemini API configurada correctamente
+2025-10-25 10:18:40,091 - INFO - OpenAI API key configurada correctamente
+2025-10-25 10:18:40,116 - INFO - Atajos de teclado configurados:
+2025-10-25 10:18:40,116 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 10:18:40,117 - INFO -    Ctrl+F2: Copiar última respuesta
+2025-10-25 10:18:40,117 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 10:18:40,118 - INFO -    Ctrl+F4: Salir de la aplicación
+2025-10-25 10:18:44,784 - INFO - Analizando texto seleccionado...
+2025-10-25 10:18:45,101 - INFO - Texto a analizar: Ahora deberías poder:
+✅ Seleccionar texto en cualquier aplicación
+✅ Presionar Ctrl+F1 para analiza...
+2025-10-25 10:18:45,844 - ERROR - Error al analizar texto: 404 models/gemini-1.5-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-25 10:20:30,333 - INFO - Cerrando aplicacion...
+2025-10-25 10:20:35,728 - INFO - Gemini API configurada correctamente
+2025-10-25 10:20:35,728 - INFO - OpenAI API key configurada correctamente
+2025-10-25 10:20:35,744 - INFO - Atajos de teclado configurados:
+2025-10-25 10:20:35,745 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 10:20:35,745 - INFO -    Ctrl+F2: Copiar última respuesta
+2025-10-25 10:20:35,745 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 10:20:35,746 - INFO -    Ctrl+F4: Salir de la aplicación
+2025-10-25 10:20:39,548 - INFO - Analizando texto seleccionado...
+2025-10-25 10:20:39,864 - INFO - Texto a analizar: Ahora deberías poder:
+Seleccionar texto en cualquier aplicación
+Presionar Ctrl+F1 para analizar
+V...
+2025-10-25 10:20:40,528 - ERROR - Error al analizar texto: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-10-25 10:21:13,799 - INFO - Cerrando aplicacion...
+2025-10-25 10:21:55,000 - INFO - Gemini API configurada correctamente
+2025-10-25 10:21:55,001 - INFO - OpenAI API key configurada correctamente
+2025-10-25 10:21:55,021 - INFO - Atajos de teclado configurados:
+2025-10-25 10:21:55,021 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 10:21:55,022 - INFO -    Ctrl+F2: Copiar última respuesta
+2025-10-25 10:21:55,022 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 10:21:55,022 - INFO -    Ctrl+F4: Salir de la aplicación
+2025-10-25 10:22:40,108 - INFO - Cerrando aplicacion...
+2025-10-25 10:22:44,479 - INFO - Gemini API configurada correctamente
+2025-10-25 10:22:44,480 - INFO - OpenAI API key configurada correctamente
+2025-10-25 10:22:44,504 - INFO - Atajos de teclado configurados:
+2025-10-25 10:22:44,504 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 10:22:44,504 - INFO -    Ctrl+F2: Copiar última respuesta
+2025-10-25 10:22:44,505 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 10:22:44,505 - INFO -    Ctrl+F4: Salir de la aplicación
+2025-10-25 10:22:49,715 - INFO - Analizando texto seleccionado...
+2025-10-25 10:22:50,033 - INFO - Texto a analizar: Ahora puedes usar la aplicación:
+Selecciona texto en cualquier aplicación
+Presiona Ctrl+F1 para an...
+2025-10-25 10:22:55,353 - INFO - Respuesta obtenida: La respuesta útil y detallada al texto proporcionado es la siguiente:
+
+**Análisis:**
+
+El texto descr...
+2025-10-25 10:23:07,457 - INFO - Respuesta copiada al portapapeles
+2025-10-25 10:23:24,624 - INFO - Respuesta copiada al portapapeles
+2025-10-25 10:24:55,101 - INFO - Cerrando aplicacion...
+2025-10-25 10:26:58,732 - INFO - Gemini API configurada correctamente
+2025-10-25 10:26:58,732 - INFO - OpenAI API key configurada correctamente
+2025-10-25 10:26:58,750 - INFO - Atajos de teclado configurados:
+2025-10-25 10:26:58,750 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 10:26:58,750 - INFO -    Ctrl+F2: Escribir respuesta en campo activo
+2025-10-25 10:26:58,751 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 10:26:58,751 - INFO -    Ctrl+F4: Salir de la aplicacion
+2025-10-25 10:27:18,786 - INFO - Analizando texto seleccionado...
+2025-10-25 10:27:19,102 - INFO - Texto a analizar: API REST para gestión de usuarios, items y préstamos con Spring Boot.
+
+Características principales...
+2025-10-25 10:27:22,835 - WARNING - No hay respuesta para escribir
+2025-10-25 10:27:29,412 - INFO - Respuesta obtenida: De acuerdo, analicemos este texto que describe una API REST desarrollada con Spring Boot:
+
+**Resumen...
+2025-10-25 10:28:28,690 - INFO - Cerrando aplicacion...
+2025-10-25 10:28:55,671 - INFO - Gemini API configurada correctamente
+2025-10-25 10:28:55,671 - INFO - OpenAI API key configurada correctamente
+2025-10-25 10:28:55,691 - INFO - Atajos de teclado configurados:
+2025-10-25 10:28:55,691 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 10:28:55,692 - INFO -    Ctrl+F2: Escribir respuesta en campo activo
+2025-10-25 10:28:55,692 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 10:28:55,693 - INFO -    Ctrl+F4: Salir de la aplicacion
+2025-10-25 10:29:11,270 - INFO - Analizando texto seleccionado...
+2025-10-25 10:29:11,587 - INFO - Texto a analizar: Características principales:
+
+Autenticación con Spring Security (Basic Auth)
+Control de acceso ba...
+2025-10-25 10:29:19,743 - INFO - Respuesta obtenida: Este texto describe las características principales de una aplicación backend (probablemente una API...
+2025-10-25 10:29:53,704 - INFO - Cerrando aplicacion...
+2025-10-25 10:52:00,027 - INFO - Gemini API configurada correctamente
+2025-10-25 10:52:00,028 - INFO - OpenAI API key configurada correctamente
+2025-10-25 10:52:00,070 - INFO - Atajos de teclado configurados:
+2025-10-25 10:52:00,071 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 10:52:00,072 - INFO -    Ctrl+F2: Escribir respuesta en campo activo
+2025-10-25 10:52:00,072 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 10:52:00,073 - INFO -    Ctrl+F4: Salir de la aplicacion
+2025-10-25 10:54:02,891 - INFO - Analizando texto seleccionado...
+2025-10-25 10:54:03,254 - INFO - Texto a analizar: AIzaSyCdwdx4jt2eldBzOfeKzkQuwA-Fd6GgNKQ...
+2025-10-25 10:54:05,938 - WARNING - No hay respuesta para escribir
+2025-10-25 10:54:14,536 - INFO - Respuesta obtenida: El texto proporcionado "AIzaSyCdwdx4jt2eldBzOfeKzkQuwA-Fd6GgNKQ" parece ser una **clave API de Googl...
+2025-10-25 10:55:16,848 - INFO - Cerrando aplicacion...
+2025-10-25 11:00:19,908 - INFO - Gemini API configurada correctamente
+2025-10-25 11:00:19,908 - INFO - OpenAI API key configurada correctamente
+2025-10-25 11:00:19,951 - INFO - Atajos de teclado configurados:
+2025-10-25 11:00:19,952 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 11:00:19,953 - INFO -    Ctrl+F2: Escribir respuesta en campo activo
+2025-10-25 11:00:19,953 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 11:00:19,954 - INFO -    Ctrl+F4: Salir de la aplicacion
+2025-10-25 11:00:25,145 - INFO - Analizando texto seleccionado...
+2025-10-25 11:00:25,514 - INFO - Texto a analizar: ¿Cómo se evita un bucle infinito en la serialización JSON de relaciones bidireccionales?...
+2025-10-25 11:00:29,311 - WARNING - No hay respuesta para escribir
+2025-10-25 11:00:37,350 - INFO - Respuesta obtenida: ## Cómo Evitar Bucles Infinitos en la Serialización JSON de Relaciones Bidireccionales
+
+La serializa...
+2025-10-25 11:03:39,331 - ERROR - Error al escribir respuesta: PyAutoGUI fail-safe triggered from mouse moving to a corner of the screen. To disable this fail-safe, set pyautogui.FAILSAFE to False. DISABLING FAIL-SAFE IS NOT RECOMMENDED.
+2025-10-25 11:04:34,631 - INFO - Cerrando aplicacion...
+2025-10-25 11:11:24,185 - INFO - Gemini API configurada correctamente
+2025-10-25 11:11:24,186 - INFO - OpenAI API key configurada correctamente
+2025-10-25 11:11:24,226 - INFO - Atajos de teclado configurados:
+2025-10-25 11:11:24,227 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 11:11:24,227 - INFO -    Ctrl+F2: Escribir respuesta en campo activo
+2025-10-25 11:11:24,228 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 11:11:24,228 - INFO -    Ctrl+F4: Salir de la aplicacion
+2025-10-25 11:13:34,909 - INFO - Analizando texto seleccionado...
+2025-10-25 11:13:35,286 - INFO - Texto a analizar: Que son los Query Methods de manera resumida en los repositorios de java...
+2025-10-25 11:13:36,805 - WARNING - No hay respuesta para escribir
+2025-10-25 11:13:41,257 - INFO - Respuesta obtenida: ## Query Methods en Repositorios de Java: Resumen
+
+En el contexto de los repositorios de Java (espec...
+2025-10-25 11:19:47,944 - INFO - Cerrando aplicacion...
+2025-10-25 11:24:25,382 - INFO - Gemini API configurada correctamente
+2025-10-25 11:24:25,383 - INFO - OpenAI API key configurada correctamente
+2025-10-25 11:24:25,411 - INFO - Atajos de teclado configurados:
+2025-10-25 11:24:25,412 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 11:24:25,413 - INFO -    Ctrl+F2: Escribir respuesta en campo activo
+2025-10-25 11:24:25,414 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 11:24:25,414 - INFO -    Ctrl+F4: Salir de la aplicacion
+2025-10-25 11:24:31,340 - INFO - Analizando texto seleccionado...
+2025-10-25 11:24:31,712 - INFO - Texto a analizar: Describe de forma muy general cómo desplegar una API REST de Spring Boot usando un Dockerfile en Ren...
+2025-10-25 11:24:35,411 - WARNING - No hay respuesta para escribir
+2025-10-25 11:24:36,686 - INFO - Respuesta obtenida: ¡Claro! Aquí tienes un resumen conciso de cómo desplegar una API REST de Spring Boot en Render.com u...
+2025-10-25 11:28:39,566 - INFO - Cerrando aplicacion...
+2025-10-25 11:43:36,941 - INFO - Gemini API configurada correctamente
+2025-10-25 11:43:36,942 - INFO - OpenAI API key configurada correctamente
+2025-10-25 11:43:36,991 - INFO - Atajos de teclado configurados:
+2025-10-25 11:43:36,991 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 11:43:36,992 - INFO -    Ctrl+F2: Escribir respuesta en campo activo
+2025-10-25 11:43:36,992 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 11:43:36,992 - INFO -    Ctrl+F4: Salir de la aplicacion
+2025-10-25 11:43:38,914 - INFO - Analizando texto seleccionado...
+2025-10-25 11:43:39,284 - INFO - Texto a analizar: Como se evita un bucle infinito en la serialización de JSON de relaciones bidirecionales (RESUMIDAME...
+2025-10-25 11:43:43,159 - INFO - Respuesta obtenida: Para evitar un bucle infinito en la serialización JSON de relaciones bidireccionales, puedes usar la...
+2025-10-25 11:45:52,603 - INFO - Cerrando aplicacion...
+2025-10-25 11:52:11,820 - INFO - Gemini API configurada correctamente
+2025-10-25 11:52:11,822 - INFO - OpenAI API key configurada correctamente
+2025-10-25 11:52:11,977 - INFO - Atajos de teclado configurados:
+2025-10-25 11:52:11,980 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 11:52:11,982 - INFO -    Ctrl+F2: Escribir respuesta en campo activo
+2025-10-25 11:52:11,983 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 11:52:11,984 - INFO -    Ctrl+F4: Salir de la aplicacion
+2025-10-25 11:53:44,458 - INFO - Analizando texto seleccionado...
+2025-10-25 11:53:44,832 - INFO - Texto a analizar: Genera un ejercicio (SOLO CODIGO NO DOCUMENTACION NO TEXTO ADICIONAL NI COMENTARIOS) El ejercicio pr...
+2025-10-25 11:53:49,161 - WARNING - No hay respuesta para escribir
+2025-10-25 11:53:49,640 - INFO - Respuesta obtenida: ```java
+// Producto.java
+import javax.persistence.*;
+
+@Entity
+@Table(name = "productos")
+public clas...
+2025-10-25 11:54:21,667 - INFO - Cerrando aplicacion...
+2025-10-25 11:57:33,709 - INFO - Gemini API configurada correctamente
+2025-10-25 11:57:33,710 - INFO - OpenAI API key configurada correctamente
+2025-10-25 11:57:33,734 - INFO - Atajos de teclado configurados:
+2025-10-25 11:57:33,735 - INFO -    Ctrl+F1: Analizar texto seleccionado
+2025-10-25 11:57:33,736 - INFO -    Ctrl+F2: Escribir respuesta en campo activo
+2025-10-25 11:57:33,736 - INFO -    Ctrl+F3: Cambiar API
+2025-10-25 11:57:33,737 - INFO -    Ctrl+F4: Salir de la aplicacion
+2025-10-25 11:58:39,490 - INFO - Analizando texto seleccionado...
+2025-10-25 11:58:39,857 - INFO - Texto a analizar: Crea las capas básicas de una API REST para gestionar productos en Spring Boot
+
+Tu tarea es diseña...
+2025-10-25 11:58:48,198 - INFO - Respuesta obtenida: **Entidad Producto:**
+
+```java
+import jakarta.persistence.*;
+
+@Entity
+public class Producto {
+    @I...
